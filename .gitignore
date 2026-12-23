@@ -1,0 +1,10 @@
+*.d
+*.o
+
+# binaries
+mucc
+test_unicode
+test_lexer
+
+# Debug
+*.dSYM/
